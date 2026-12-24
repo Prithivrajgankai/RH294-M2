@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Initial Setup Information - EX294 Mock 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header with 4-Hour Timer -->
+  <header class="exam-header">
+    <div class="header-brand">
+      <img src="RedHat.jpg" alt="Red Hat">
+      <div>
+        <h1>EX294 MOCK EXAMINATION</h1>
+        <span>Red Hat Certified Engineer (RHCE) &mdash; Mock 2</span>
+      </div>
+    </div>
+    <div id="timer-box" class="timer-box">
+      <div class="timer-label">Time Remaining</div>
+      <div id="exam-timer" class="timer-display">04:00:00</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="setup-bar">
+      <a class="btn btn-secondary" href="index.html">&larr; Back to Question List</a>
+      
+    </div>
+
+    <section class="card">
+      <h2>Initial Setup Information</h2>
+      <div class="q-content">
+        <p class="P3">Additional setup information &nbsp;</p>
+<p class="P3">Your Domainname:-   lab.example.com &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp; &nbsp;   &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp; &nbsp; &nbsp; </p>
+<p class="P3">Your Network    172.25.250.0/255.255.255.0 &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p class="P3">Hostname and ip addresses :  &nbsp; &nbsp;</p>
+<p class="P3">workstation.lab.example.com  - 172.25.250.9  &nbsp; &nbsp; </p>
+<p class="P3">node1.lab.example.com    - 172.25.250.10 &nbsp; &nbsp;</p>
+<p class="P3">noed2.lab.example.com    - 172.25.250.11 &nbsp; &nbsp;</p>
+<p class="P3">node3.lab.example.com - 172.25.250.12  &nbsp; &nbsp;</p>
+<p class="P3">node4.lab.example.com - 172.25.250.13  &nbsp; &nbsp;</p>
+<p class="P3">node5.lab.example.com - 172.25.250.220  &nbsp; &nbsp;</p>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<p class="P3">* All node Root user password is redhat. </p>
+<p class="P3">* Control node : <b>workstation</b> &nbsp; &nbsp; &nbsp; Manage node : <b>node1, node2, node3, node4, node5 </b></p>
+<p class="P3">* Create all the playbooks under <b>/home/student/ansible </b> as <b>student</b> user and The user <b>devops</b> will have SUDO access to all manage nodes. </p>
+<p class="P3">* Git Server is <b>http://utility.lab.example.com:3000</b> </p>
+<p class="P3">* Configure Git Repository is <b>http://utility.lab.example.com:3000/student/ansible.git</b> </p>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      EX294 Mock Examination Portal &bull; 4-Hour Timed Session
+    </div>
+  </main>
+
+  <!-- Full-Screen Lock Overlay when 4 hours expire -->
+  <div id="expired-overlay">
+    <div class="expired-card">
+      <h2>Time Expired</h2>
+      <p>Your 4-hour examination window has ended. Question access is now closed.</p>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

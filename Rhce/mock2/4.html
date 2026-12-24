@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RHCE Question - EX294 Mock 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header with 4-Hour Timer -->
+  <header class="exam-header">
+    <div class="header-brand">
+      <img src="RedHat.jpg" alt="Red Hat">
+      <div>
+        <h1>EX294 MOCK EXAMINATION</h1>
+        <span>Red Hat Certified Engineer (RHCE) &mdash; Mock 2</span>
+      </div>
+    </div>
+    <div id="timer-box" class="timer-box">
+      <div class="timer-label">Time Remaining</div>
+      <div id="exam-timer" class="timer-display">04:00:00</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="setup-bar">
+      <a class="btn btn-secondary" href="index.html">&larr; Back to Question List</a>
+      <a class="btn" href="setup.html">Initial Setup Instructions</a>
+    </div>
+
+    <section class="card">
+      <h2>RHCE Question</h2>
+      <div class="q-content">
+        &nbsp 4) Create role named apache under roles directory. <br><br>
+&nbsp a) Install httpd package and the service should be start and enabled at boot. &nbsp  <br>
+&nbsp b) Add firewall rule to allow web server <br>
+&nbsp c) The index.html.j2 should contain <br>
+&nbsp &nbsp &nbsp &nbsp  My host is <b>HOST</b> on <b>IPADDRESS</b> <br>
+&nbsp &nbsp &nbsp Where <b>HOST</b> is fully qualified domain name. <br>
+&nbsp d) Create a playbook named web_role.yml and run the role in dev group. <br>
+&nbsp e) Push the apache role and web_role.yml file to Git <br>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      EX294 Mock Examination Portal &bull; 4-Hour Timed Session
+    </div>
+  </main>
+
+  <!-- Full-Screen Lock Overlay when 4 hours expire -->
+  <div id="expired-overlay">
+    <div class="expired-card">
+      <h2>Time Expired</h2>
+      <p>Your 4-hour examination window has ended. Question access is now closed.</p>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

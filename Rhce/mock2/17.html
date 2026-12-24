@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RHCE Question - EX294 Mock 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header with 4-Hour Timer -->
+  <header class="exam-header">
+    <div class="header-brand">
+      <img src="RedHat.jpg" alt="Red Hat">
+      <div>
+        <h1>EX294 MOCK EXAMINATION</h1>
+        <span>Red Hat Certified Engineer (RHCE) &mdash; Mock 2</span>
+      </div>
+    </div>
+    <div id="timer-box" class="timer-box">
+      <div class="timer-label">Time Remaining</div>
+      <div id="exam-timer" class="timer-display">04:00:00</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="setup-bar">
+      <a class="btn btn-secondary" href="index.html">&larr; Back to Question List</a>
+      <a class="btn" href="setup.html">Initial Setup Instructions</a>
+    </div>
+
+    <section class="card">
+      <h2>RHCE Question</h2>
+      <div class="q-content">
+        &nbsp 3)   Create a directory "mycollections" under the /home/student/ansible. And create a playbook named requirements.yml under the 'mycollections' directory and install the collections under it using galaxy
+command. <br>
+&nbsp a) Using the given url 'http://localhost/Rhce' to install you collections <br><br>
+&nbsp You need to install these listed collection: &nbsp <br>
+&nbsp&nbsp&nbsp - ansible-posix-1.4.0.tar.gz <br>
+&nbsp&nbsp&nbsp  - community-general-7.3.0.tar.gz <br><br>
+&nbsp b) Please push the requirements.yml file resides under the mycollections directory to Git. <br>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      EX294 Mock Examination Portal &bull; 4-Hour Timed Session
+    </div>
+  </main>
+
+  <!-- Full-Screen Lock Overlay when 4 hours expire -->
+  <div id="expired-overlay">
+    <div class="expired-card">
+      <h2>Time Expired</h2>
+      <p>Your 4-hour examination window has ended. Question access is now closed.</p>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

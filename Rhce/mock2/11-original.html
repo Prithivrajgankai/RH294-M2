@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RHCE Question (11 Original) - EX294 Mock 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header with 4-Hour Timer -->
+  <header class="exam-header">
+    <div class="header-brand">
+      <img src="RedHat.jpg" alt="Red Hat">
+      <div>
+        <h1>EX294 MOCK EXAMINATION</h1>
+        <span>Red Hat Certified Engineer (RHCE) &mdash; Mock 2</span>
+      </div>
+    </div>
+    <div id="timer-box" class="timer-box">
+      <div class="timer-label">Time Remaining</div>
+      <div id="exam-timer" class="timer-display">04:00:00</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="setup-bar">
+      <a class="btn btn-secondary" href="index.html">&larr; Back to Question List</a>
+      <a class="btn" href="setup.html">Initial Setup Instructions</a>
+    </div>
+
+    <section class="card">
+      <h2>RHCE Question (11 Original)</h2>
+      <div class="q-content">
+        &nbsp 11) Download the variable file http://content.example.com/Rhce/user_list.yml and store it under /home/student/ansible/. <br></center>
+&nbsp &nbsp &nbsp * Using two variable files vault.yml and user_list.yml, create playbook users.yml under /home/student/ansible for creating users as follows. <br></center>
+<br>
+<br>
+&nbsp a) Playbook name users.yml and run in all nodes using two variable files. <br></center>
+&nbsp b) Create user and Assign a password as hashed using SHA512.<br></center>
+&nbsp c) Create a group development and management. <br></center>
+&nbsp d) if job == developer it should add the user and they need to add development group in dev and test group. <br></center>
+&nbsp e) if job == manager it should add the user and they need to add management group in test group.  <br></center>
+&nbsp f) Use when condition for each play. <br></center>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      EX294 Mock Examination Portal &bull; 4-Hour Timed Session
+    </div>
+  </main>
+
+  <!-- Full-Screen Lock Overlay when 4 hours expire -->
+  <div id="expired-overlay">
+    <div class="expired-card">
+      <h2>Time Expired</h2>
+      <p>Your 4-hour examination window has ended. Question access is now closed.</p>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EX294 Mock Examination - Mock 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header with 4-Hour Timer -->
+  <header class="exam-header">
+    <div class="header-brand">
+      <img src="RedHat.jpg" alt="Red Hat">
+      <div>
+        <h1>EX294 MOCK EXAMINATION</h1>
+        <span>Red Hat Certified Engineer (RHCE) &mdash; Mock 2</span>
+      </div>
+    </div>
+    <div id="timer-box" class="timer-box">
+      <div class="timer-label">Time Remaining</div>
+      <div id="exam-timer" class="timer-display">04:00:00</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="note-banner">
+      <strong>NOTE:</strong> Candidate, please check the box next to each question after completing it for your reference. Your progress is saved automatically in this browser.
+    </div>
+
+    <div class="setup-bar">
+      <a class="btn" href="setup.html">Open Initial Setup Instructions</a>
+    </div>
+
+    <!-- Live Progress Bar -->
+    <div class="progress-card">
+      <div class="progress-header">
+        <span>Exam Progress</span>
+        <span id="progress-text">0 / 17 Completed (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Question List -->
+    <section class="card">
+      <h2>EX294 RHCE Questions</h2>
+      <ul class="q-list">
+        <li class="q-item"><input type="checkbox" data-qid="1"><a href="1.html">1. Configure Ansible on the control node.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="2"><a href="2.html">2. Repository.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="3"><a href="17.html">3. Installing Collections.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="4"><a href="3.html">4. Role creation.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="5"><a href="4.html">5. Webserver.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="6"><a href="5.html">6. Role usage.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="7"><a href="6.html">7. Creating system roles.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="8"><a href="7.html">8. Install packages on nodes.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="9"><a href="8.html">9. Creating link directory.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="10"><a href="9.html">10. Configuring a variable file.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="11"><a href="10.html">11. Create users and group.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="12"><a href="11.html">12. Hardware report.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="13"><a href="12.html">13. Replace the file content.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="14"><a href="13.html">14. Node information.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="15"><a href="14.html">15. Rekey.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="16"><a href="15.html">16. Crontab.</a></li>
+        <li class="q-item"><input type="checkbox" data-qid="17"><a href="16.html">17. Creating lvm.</a></li>
+      </ul>
+    </section>
+
+    <div class="footer-note">
+      EX294 Mock Examination Portal &bull; 4-Hour Timed Session
+    </div>
+  </main>
+
+  <!-- Full-Screen Lock Overlay when 4 hours expire -->
+  <div id="expired-overlay">
+    <div class="expired-card">
+      <h2>Time Expired</h2>
+      <p>Your 4-hour examination window has ended. Question access is now closed.</p>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

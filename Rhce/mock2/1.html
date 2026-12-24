@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RHCE Question - EX294 Mock 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header with 4-Hour Timer -->
+  <header class="exam-header">
+    <div class="header-brand">
+      <img src="RedHat.jpg" alt="Red Hat">
+      <div>
+        <h1>EX294 MOCK EXAMINATION</h1>
+        <span>Red Hat Certified Engineer (RHCE) &mdash; Mock 2</span>
+      </div>
+    </div>
+    <div id="timer-box" class="timer-box">
+      <div class="timer-label">Time Remaining</div>
+      <div id="exam-timer" class="timer-display">04:00:00</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="setup-bar">
+      <a class="btn btn-secondary" href="index.html">&larr; Back to Question List</a>
+      <a class="btn" href="setup.html">Initial Setup Instructions</a>
+    </div>
+
+    <section class="card">
+      <h2>RHCE Question</h2>
+      <div class="q-content">
+        &nbsp 1) Configure Ansible Control Node. <br><br>
+&nbsp * Create a static inventory file called /home/student/ansible/inventory as follows: <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- node1.lab.example.com is a member of the dev host group <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- node2.lab.example.com is a member of the dev host group <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- node3.lab.example.com is a member of the test host group <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- node4.lab.example.com is a member of the balancers host group <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- node5.lab.example.com is a member of the prod host group <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- The prod group is a member of the webservers host group <br><br>
+&nbsp * Create a configuration file called ansible.cfg as follows: <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- The host inventory file /home/student/ansible/inventory should be defined <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- The location of roles used in playbooks is defined as /home/student/ansible/roles &nbsp <br>
+&nbsp &nbsp &nbsp &nbsp &nbsp -- The location of collections used in playbooks is defined as /home/student/ansible/mycollections <br>
+&nbsp * Push the inventory file and ansible.cfg to Git <br>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      EX294 Mock Examination Portal &bull; 4-Hour Timed Session
+    </div>
+  </main>
+
+  <!-- Full-Screen Lock Overlay when 4 hours expire -->
+  <div id="expired-overlay">
+    <div class="expired-card">
+      <h2>Time Expired</h2>
+      <p>Your 4-hour examination window has ended. Question access is now closed.</p>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>
