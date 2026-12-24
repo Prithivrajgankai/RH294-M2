@@ -33,15 +33,15 @@
       <h2>RHCE Question</h2>
       <div class="q-content">
         &nbsp 11) Collect hardware report using playbook in all nodes. <br><br>
-&nbsp a) Download hwreport.txt from the url http://localhost/Rhce/hardwarereport.txt and save it under /root. &nbsp  <br><br>
+&nbsp a) Download hwreport.txt from the url http://localhost/Rhce/hwreport.txt and save it under /root. &nbsp  <br><br>
 &nbsp /root/hwreport.txt should have the content with node informations as key=value. <br>
-&nbsp # hardwarereport <br>
-&nbsp HOST= hostname<br>
-&nbsp MEMORY= memtotal<br>
-&nbsp BIOS= bios_version<br>
-&nbsp DISK_SIZE_SDA= size_of_sda<br>
-&nbsp DISK_SIZE_SDB= size_of_sdb<br><br>
-&nbsp b) If there no information it have to show "None". <br>
+&nbsp #hwreport <br>
+&nbsp HOSTNAME=inventoryhost<br>
+&nbsp MEMORY=memtotal<br>
+&nbsp CPU=processor<br>
+&nbsp DISK_SIZE_SDA=disk_size_vda<br>
+&nbsp DISK_SIZE_SDB=disk_size_vdb<br><br>
+&nbsp b) If there no information it have to show "NONE". <br>
 &nbsp c) Playbook name should be hardware.yml and push it to Git.<br>
       </div>
     </section>
