@@ -9,4 +9,4 @@
 # sh exam-init.sh
 # Now open firefox and type "http://localhost/Rhce/mock2/"
 # That's IT!
-#(Note: This branch is for RHEL Version-10. For RHEL Version-9, please switch to V9K Git Branch)
+# (Note: This branch is for RHEL Version-10. For RHEL Version-9, please switch to V9K Git Branch)
