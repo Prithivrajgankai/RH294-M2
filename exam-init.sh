@@ -25,4 +25,9 @@ sh init-dns.sh  > /dev/null 2>&1
 ansible-galaxy collection install http://localhost/Rhce/redhat-rhel_system_roles-1.0.0.tar.gz -p /usr/share/ansible/collections/ > /dev/null 2>&1
 wget  http://localhost/Rhce/initialscripts.sh    > /dev/null 2>&1
 sh initialscripts.sh > /dev/null 2>&1
+ssh root@servera  "rm -rf /etc/yum.repos.d/*"   > /dev/null 2>&1
+ssh root@serverb  "rm -rf /etc/yum.repos.d/*"   > /dev/null 2>&1
+ssh root@serverc  "rm -rf /etc/yum.repos.d/*"   > /dev/null 2>&1
+ssh root@serverd  "rm -rf /etc/yum.repos.d/*"   > /dev/null 2>&1
+ssh root@utility  "rm -rf /etc/yum.repos.d/*"   > /dev/null 2>&1
 echo -ne '###########################(100%)\n'
