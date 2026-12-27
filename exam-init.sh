@@ -17,6 +17,17 @@ cp -rf Rhce  /var/www/html/Rhce     > /dev/null 2>&1
 mkdir /var/www/html/Rhce/redhat-rhel_system_roles     > /dev/null 2>&1
 tar -zxf /var/www/html/Rhce/redhat-rhel_system_roles-1.0.0.tar.gz -C /var/www/html/Rhce/redhat-rhel_system_roles/    > /dev/null 2>&1
 systemctl  restart httpd   > /dev/null 2>&1
+
+HOSTS="workstation servera serverb serverc serverd utility"
+CONF="/etc/dnf/dnf.conf"
+
+for host in $HOSTS; do
+  ssh -o BatchMode=yes -o ConnectTimeout=5 "root@$host" \
+    "sed -i 's|^exclude=python3\*|#exclude=python3*|' $CONF" > /dev/null 2>&1
+done
+
+unset HOSTS CONF  > /dev/null 2>&1
+
 wget  localhost/Rhce/init-dns.sh  > /dev/null 2>&1
 sh init-dns.sh  > /dev/null 2>&1
 ansible-galaxy collection install http://localhost/Rhce/redhat-rhel_system_roles-1.0.0.tar.gz -p /usr/share/ansible/collections/ > /dev/null 2>&1
